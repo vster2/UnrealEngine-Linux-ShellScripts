@@ -1,0 +1,8 @@
+You can copy and paste these depending on where you are executing from.
+
+
+Terminal/Shell Script: Exec= QT_SCALE_FACTOR=unset QT_AUTO_SCREEN_SCALE_FACTOR=unset GDK_SCALE=unset GDK_DPI_SCALE=unset SDL_VIDEODRIVER=x11
+
+Rider: Exec=;QT_SCALE_FACTOR=unset;QT_AUTO_SCREEN_SCALE_FACTOR=unset;GDK_SCALE=unset;GDK_DPI_SCALE=unset;SDL_VIDEODRIVER=x11
+
+Libre Menu Editor (Main Menu): env Exec= env QT_SCALE_FACTOR=unset env QT_AUTO_SCREEN_SCALE_FACTOR=unset env GDK_SCALE=unset env GDK_DPI_SCALE=unset env SDL_VIDEODRIVER=x11

@@ -1,2 +1,6 @@
 # UnrealEngine-Linux-ShellScripts
-Just some shell scripts to make using Unreal Engine more convenient on Linux.
+Just put these in your project directory and execute them. All of these can either be executed with the terminal or by double clicking, but for the ones where you would want to see progress or an output I would recommend executing them in the terminal.
+
+With Unreal Engine 5.5+ building static lighting fails because the engine is expecting swarm which isn't a thing on the Linux version so I found fix and revert lightmass fix shell scripts by AmrSrour https://forums.unrealengine.com/t/linux-unreal-engine-build-light-fix/2735917 on the Unreal Engine forums. To use that put those shell scripts in your engine directory (doesn't matter if it's a source or binary build) then execute it.
+
+The UnrealEngine.kwinrule file is for KDE Plasma and you can go to System Settings -> Window Management -> Window Rules and import it, this just makes the engine more useable. For the maximize vertically and horizontally options I have those off by default because it affects detached windows like the a blueprint, the project browser, or the save dialog (it also didn't work for UE 5.7 for me), you can enable it if you want though it's only useful in UE 5.7 - 5.9 where they switched to SDL3. For me with UE 5.8 (probably 5.7 and 5.9 too) focus protection is very useful when there is a notification on the bottom right but I don't know how it will work on all setups so you might rather use focus stealing prevention instead.

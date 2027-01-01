@@ -1,0 +1,14 @@
+[Settings for UnrealEditor]
+Description=Settings for UnrealEditor
+decorationpolicy=none
+decorationpolicyrule=2
+fpplevel=3
+fpplevelrule=2
+fsplevel=4
+fsplevelrule=1
+maximizehoriz=true
+maximizehorizrule=1
+maximizevert=true
+maximizevertrule=1
+wmclass=UnrealEditor
+wmclassmatch=1
